@@ -1,0 +1,285 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Liquid Memories - OME Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Noto+Serif:wght@400;600;700&amp;family=Public+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "on-tertiary-container": "#4a3f00",
+                "outline": "#737784",
+                "on-tertiary-fixed-variant": "#524600",
+                "surface-container-low": "#f5f3f4",
+                "on-surface-variant": "#434653",
+                "secondary": "#5a5f63",
+                "on-tertiary-fixed": "#211b00",
+                "outline-variant": "#c3c6d5",
+                "secondary-fixed": "#dfe3e8",
+                "on-surface": "#1b1c1d",
+                "tertiary-fixed": "#f8e37f",
+                "surface": "#faf9fa",
+                "primary": "#003686",
+                "on-secondary-fixed": "#171c20",
+                "on-primary": "#ffffff",
+                "on-primary-fixed-variant": "#00419e",
+                "surface-dim": "#dbdadb",
+                "on-primary-fixed": "#001946",
+                "surface-container": "#efedee",
+                "inverse-surface": "#303031",
+                "primary-fixed-dim": "#b1c5ff",
+                "tertiary-container": "#beab4e",
+                "inverse-primary": "#b1c5ff",
+                "primary-fixed": "#dae2ff",
+                "surface-bright": "#faf9fa",
+                "surface-variant": "#e3e2e3",
+                "on-secondary-container": "#606569",
+                "secondary-container": "#dfe3e8",
+                "on-primary-container": "#b0c5ff",
+                "on-background": "#1b1c1d",
+                "error-container": "#ffdad6",
+                "background": "#faf9fa",
+                "tertiary-fixed-dim": "#dbc766",
+                "on-tertiary": "#ffffff",
+                "tertiary": "#6d5e00",
+                "inverse-on-surface": "#f2f0f1",
+                "surface-container-high": "#e9e8e9",
+                "on-secondary-fixed-variant": "#42474b",
+                "on-error": "#ffffff",
+                "surface-container-lowest": "#ffffff",
+                "error": "#ba1a1a",
+                "on-error-container": "#93000a",
+                "primary-container": "#094cb2",
+                "surface-container-highest": "#e3e2e3",
+                "on-secondary": "#ffffff",
+                "secondary-fixed-dim": "#c2c7cb",
+                "surface-tint": "#2259bf"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+        },
+        "spacing": {
+                "gutter": "16px",
+                "max-width": "1280px",
+                "margin-sm": "16px",
+                "base": "8px",
+                "margin-md": "32px",
+                "margin-lg": "48px"
+        },
+        "fontFamily": {
+                "headline-md": [
+                        "Noto Serif"
+                ],
+                "headline-xl-mobile": [
+                        "Noto Serif"
+                ],
+                "label-md": [
+                        "Public Sans"
+                ],
+                "body-md": [
+                        "Inter"
+                ],
+                "headline-xl": [
+                        "Noto Serif"
+                ],
+                "headline-lg": [
+                        "Noto Serif"
+                ],
+                "body-lg": [
+                        "Inter"
+                ]
+        },
+        "fontSize": {
+                "headline-md": [
+                        "24px",
+                        {
+                                "lineHeight": "32px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-xl-mobile": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-md": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "500"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-xl": [
+                        "40px",
+                        {
+                                "lineHeight": "48px",
+                                "fontWeight": "700"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "400"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        [data-weight="fill"] .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-balance {
+            text-wrap: balance;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="w-full top-0 sticky z-50 bg-background dark:bg-surface-dim border-b border-outline-variant dark:border-outline">
+<div class="max-w-7xl mx-auto flex justify-between items-center px-margin-lg py-6">
+<a class="font-headline-lg text-headline-lg tracking-tighter text-on-surface dark:text-inverse-on-surface hover:opacity-80 transition-opacity" href="/">
+                OME Home
+            </a>
+<div class="hidden md:flex space-x-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md hover:text-primary-container transition-all duration-300 cursor-pointer transition-opacity active:opacity-70" href="/collections">Sản phẩm</a>
+<a class="text-primary border-b border-primary pb-1 font-label-md text-label-md hover:text-primary-container transition-all duration-300 cursor-pointer transition-opacity active:opacity-70" href="/scent-stories">Câu chuyện thương hiệu</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md hover:text-primary-container transition-all duration-300 cursor-pointer transition-opacity active:opacity-70" href="/process">Ảnh hưởng</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md hover:text-primary-container transition-all duration-300 cursor-pointer transition-opacity active:opacity-70" href="/about">Về chúng tôi</a>
+</div>
+<div class="flex items-center space-x-6">
+<button aria-label="Shopping Cart" class="text-primary dark:text-primary-fixed hover:text-primary-container transition-all duration-300 cursor-pointer transition-opacity active:opacity-70" data-icon="shopping_cart">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button aria-label="Profile" class="text-primary dark:text-primary-fixed hover:text-primary-container transition-all duration-300 cursor-pointer transition-opacity active:opacity-70" data-icon="person">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col items-center w-full">
+<!-- Hero Section -->
+<section class="w-full h-[819px] min-h-[600px] relative flex items-center justify-center overflow-hidden border-b border-outline-variant">
+<div class="absolute inset-0 z-0 bg-surface-container-highest">
+<img class="w-full h-full object-cover opacity-80 mix-blend-multiply" data-alt="A cinematic, wide-angle shot of a misty Vietnamese highland forest at dawn. The light is soft and diffused, cutting through heavy fog, illuminating rich, damp greens and dark earth tones. The composition is serene, vast, and evocative, reflecting a premium, modern aesthetic focused on nature and tranquility. High resolution, editorial photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDSlRJV6N8uzic33OWB9axO0hgA6dLGE7F3ctzsYjKBPRRaq3Dme6v6SmuW650Eaq_x1N4nDOZQcU-EQMc7mec2swcD-E9ODBmudFb2Y1P_cgbbzBQwu7zdtkuSz5L9SBLIv3QsRExS-qxZvcDBUNmLfS_LUeDCNrTchfHbyA5gtb9BVB9Ziit-WR9orh8_OQznJyW6LEMEk5CwGwmPT3Epo532jEkV2UYlHbWqqi2HRdtsEaWKp3_qw">
+</div>
+<div class="relative z-10 text-center max-w-4xl px-margin-sm md:px-margin-lg bg-background/80 backdrop-blur-sm p-margin-md rounded border border-outline-variant">
+<span class="block font-label-md text-label-md text-primary tracking-[0.2em] uppercase mb-4">OME HOME</span>
+<h1 class="font-headline-xl text-headline-xl text-on-surface mb-6 text-balance tracking-tight">Khởi nguồn từ những chuyến đi</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Bắt đầu từ những cuộc hành trình nhỏ, OME bắt&nbsp;đầu cuộc hành trình với của mình tại Việt Nam với dòng sản phẩm đầu tay OME Home General</p>
+</div>
+</section>
+<!-- Editorial Content -->
+<section class="max-w-7xl w-full mx-auto px-margin-sm md:px-margin-lg py-32 flex flex-col md:flex-row gap-24">
+<!-- Left Column: Sticky Meta -->
+<aside class="md:w-1/4 hidden md:block">
+<div class="sticky top-40 space-y-8">
+<div>
+<h4 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-2">Location</h4>
+<p class="font-body-md text-body-md text-on-surface">Da Lat, Vietnam</p>
+</div>
+<div>
+
+<ul class="font-body-md text-body-md text-on-surface space-y-1">
+
+
+
+
+</ul>
+</div>
+<div>
+
+
+</div>
+</div>
+</aside>
+<!-- Right Column: Narrative -->
+<article class="md:w-3/4 max-w-3xl space-y-12 text-on-surface">
+<p class="font-body-lg text-body-lg leading-relaxed text-balance">Qua thời gian học tập và làm việc tại nhiều nơi trên thế giới, trải dải dài tứ Á sang Âu, chúng tôi nhận thấy rằng việc khử mùi là vô cùng cần thiết. Hãy thử tưởng tượng bạn ăn bát phở hay lẩu,.. hoặc chỉ đơn giản đi chơi lâu ngày về nhà. Những mùi bám lên quần áo hay phòng đều rất khó chịu và dễ gây ức chế. Tuy nhiên, các sản phẩm hiện có chỉ giải quyết nhu cầu mặt, tức là chỉ dùng tinh dầu để che đi mùi chứ không hề xử lí được các phân tử gây mùi. Sản phẩm OME HOME ứng dụng công nghệ ODOR TRAP xử lí trực tiếp chúng, hứa hẹn đem đến cuộc cách mạng cho công nghệ khử mùi tại Việt Nam</p>
+<h2 class="font-headline-md text-headline-md mt-16 mb-8 text-on-background border-b border-outline-variant pb-4">Công nghệ ODOR TRAP</h2>
+<p class="font-body-md text-body-md leading-relaxed text-on-surface-variant">Công nghệ ODOR TRAP bản chất là công nghệ khử mùi, xác định và giam giữ phân tử gây mùi, từ đó triệt tiêu tận gốc chứ không chỉ đơn giảm là dùng một mùi tinh dầu khác che đi mùi đang có.&nbsp;<br>Điều này được chúng tôi thể hiện tại dòng OME Home general, điểm đặc biệt của sản phẩm là hoàn toàn không có mùi nhưng có thể xử lí toàn bộ mùi.&nbsp;</p>
+<!-- In-content Image Grid (Bento style) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-base my-16">
+<div class="aspect-square relative rounded border border-outline-variant overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up macro photography of damp moss and fallen pine needles on dark soil. The lighting highlights the texture and moisture, conveying a sense of earthy, grounded reality. The color palette is composed of deep greens, browns, and blacks, maintaining the professional, editorial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDFt48Pc07cO6MaG8JDiHRSAnZILIXzdknfEzibR6twrNXNDOphQbok2Ru2H8i6Wz31xpUpWvHsmhKBrnR_JuXdPnEsjkXBY-6vDS1yiAFe4jw8OaLbiduXhIPVPhmWvxe4n5XW02_2CkJHMSC_AeGG7rM3YT3p14oTx7WerukWt6kLVvIQ8a-_-Hu8S4omgjagjXa88AALwPOb19_vsPjTiFu054xzmBHP60xGOiqqIwKU38S5EGxNA">
+</div>
+<div class="aspect-square relative rounded border border-outline-variant overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A minimalist, brutalist-inspired distillation apparatus made of glass and stainless steel against a neutral gray background. The focus is on the precision and scientific rigor of the process. The image is clean, highly structured, and reflects a modern, authoritative brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQiJDD9UPWsc-X0keO2g-YxT-Ll56RRj9B80Lp5N6GBtb7UUatRfd2-O5uBAbt08jMsclQmJgayuF0IubWu8Fdxp1sZJin2zMV5VuAeJRZ8dcHIJwQvpFP49D0Nk85l7r8V39CcykOWZwlHA6nARQG6DeamIJEdfmydkWm2jQdj5wd-Rpb72CenCQiZgCuZKfWHfOZcAUIfKLzY8eHfN_X-UaQu5Cj5MXSn_5cSOZisgVfssa5Obn6Pw">
+</div>
+</div>
+<blockquote class="border-l-4 border-primary pl-margin-sm py-2 my-12 bg-surface-container-low/50 p-6 rounded-r">
+<p class="font-headline-md text-headline-md italic text-on-surface text-balance">
+                        "OME Home, dòng sản phẩm ứng dụng công nghệ ODOR TRAP, hoàn toàn tiêu diệt phân tử gây mùi - không che mùi"
+                    </p>
+</blockquote>
+<p class="font-body-md text-body-md leading-relaxed text-on-surface-variant">
+                    OME Home với sứ mệnh cách mạng đem đến cho ngôi nhà Việt với ứng dụng của công nghệ ODOR TRAP, mặc dù đây không phải là công nghệ mới trên thế giới, nhưng là sản phẩm đầu tiên và tiên phong ứng dụng tại Việt Nam</p>
+<!-- Product Showcase Note -->
+<div class="mt-24 p-margin-md border border-outline-variant rounded bg-surface-container-lowest flex items-center justify-between gap-8 flex-col sm:flex-row">
+<div class="space-y-4 flex-1">
+<h3 class="font-headline-md text-headline-md text-on-surface">Trải nghiệm sản phẩm</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Khám phá các dòng sản phẩm OME Home</p>
+</div>
+<button class="bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded-lg hover:bg-primary-container hover:text-on-primary-container transition-colors shadow-sm whitespace-nowrap">
+                        View Product
+                    </button>
+</div>
+</article>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-lowest w-full mt-auto border-t border-outline-variant dark:border-outline">
+<div class="max-w-7xl mx-auto px-margin-lg py-margin-md flex flex-col md:flex-row justify-between gap-gutter">
+<div class="flex flex-col space-y-4">
+<span class="font-headline-md text-headline-md text-on-surface">
+                    OME Home
+                </span>
+<p class="text-secondary dark:text-secondary-fixed font-body-md text-body-md">
+                    © 2024 OME Home. All rights reserved.
+                </p>
+</div>
+<nav class="flex flex-col md:flex-row gap-8">
+<a class="text-on-secondary-fixed-variant hover:text-primary transition-colors transition-all duration-200 font-label-md text-label-md" href="/philosophy">Philosophy</a>
+<a class="text-on-secondary-fixed-variant hover:text-primary transition-colors transition-all duration-200 font-label-md text-label-md" href="/sustainability">Sustainability</a>
+<a class="text-on-secondary-fixed-variant hover:text-primary transition-colors transition-all duration-200 font-label-md text-label-md" href="/shipping">Shipping</a>
+<a class="text-on-secondary-fixed-variant hover:text-primary transition-colors transition-all duration-200 font-label-md text-label-md" href="/contact">Contact</a>
+</nav>
+</div>
+</footer>
+
+
+</body></html>
